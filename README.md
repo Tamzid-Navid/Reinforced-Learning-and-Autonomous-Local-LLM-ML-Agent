@@ -61,8 +61,8 @@ wsl --install -d Ubuntu-22.04
 ```bash
 # inside Ubuntu
 sudo apt update && sudo apt install -y python3-venv git curl
-git clone https://github.com/Tamzid-Navid/CSE445-Assignment3-ML-Agent.git
-cd CSE445-Assignment3-ML-Agent
+git clone https://github.com/Tamzid-Navid/Reinforced-Learning-and-Autonomous-Local-LLM-ML-Agent.git
+cd Reinforced-Learning-and-Autonomous-Local-LLM-ML-Agent
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt          # CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu126
 curl -fsSL https://ollama.com/install.sh | sh

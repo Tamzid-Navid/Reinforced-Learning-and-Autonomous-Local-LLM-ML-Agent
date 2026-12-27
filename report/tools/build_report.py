@@ -20,7 +20,7 @@ import react_agent  # noqa: E402
 SS = os.path.join(ROOT, "report/screenshots")
 FIG = os.path.join(ROOT, "report/figures")
 OUT = os.path.join(ROOT, "report/CSE445_Assignment3_Khondker_Tamzidur_Rahman.docx")
-REPO = "https://github.com/Tamzid-Navid/CSE445-Assignment3-ML-Agent"
+REPO = "https://github.com/Tamzid-Navid/Reinforced-Learning-and-Autonomous-Local-LLM-ML-Agent"
 COLAB = "https://colab.research.google.com/drive/1wlfM6HqUXwNqI52oVPBMyF7sNASSuGdC?usp=sharing"
 
 doc = Document()
