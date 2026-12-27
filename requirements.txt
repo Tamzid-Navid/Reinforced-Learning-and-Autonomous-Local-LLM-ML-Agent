@@ -1,0 +1,11 @@
+# CSE 445 Assignment 3 - Python dependencies (tested versions)
+torch==2.16.0
+scikit-learn==1.10.0
+scipy==1.18.1
+numpy==2.5.5
+pandas==3.1.2
+requests==2.34.2
+pydantic==2.14.4
+matplotlib==3.11.2
+# report generation only
+python-docx

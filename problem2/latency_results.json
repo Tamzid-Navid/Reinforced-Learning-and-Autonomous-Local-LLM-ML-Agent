@@ -1,0 +1,96 @@
+{
+  "cold": [
+    {
+      "wall_s": 3.631817666999268,
+      "load_s": 1.60760425,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 150.5077422953316,
+      "gen_tokens": 46,
+      "gen_tok_s": 25.791374691484698
+    }
+  ],
+  "warm_short": [
+    {
+      "wall_s": 1.799133874999825,
+      "load_s": 0.005745167,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 852.493543615074,
+      "gen_tokens": 46,
+      "gen_tok_s": 26.375935055567215
+    },
+    {
+      "wall_s": 2.0766745420005464,
+      "load_s": 0.00107225,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 856.4231738035264,
+      "gen_tokens": 46,
+      "gen_tok_s": 22.701150701588933
+    },
+    {
+      "wall_s": 2.4429203330000746,
+      "load_s": 0.001614959,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 697.0212591484039,
+      "gen_tokens": 46,
+      "gen_tok_s": 19.437487561064348
+    },
+    {
+      "wall_s": 2.57880991699858,
+      "load_s": 0.00390275,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 587.5440658049354,
+      "gen_tokens": 46,
+      "gen_tok_s": 18.43971915506
+    },
+    {
+      "wall_s": 2.3702657079993514,
+      "load_s": 0.001654917,
+      "prompt_tokens": 34,
+      "prompt_tok_s": 646.6951973371374,
+      "gen_tokens": 46,
+      "gen_tok_s": 19.965381764141135
+    }
+  ],
+  "warm_react": [
+    {
+      "wall_s": 5.305452291999245,
+      "load_s": 0.002596417,
+      "prompt_tokens": 670,
+      "prompt_tok_s": 174.5850543207065,
+      "gen_tokens": 27,
+      "gen_tok_s": 18.755222808573777
+    },
+    {
+      "wall_s": 1.4153338329997496,
+      "load_s": 0.003025042,
+      "prompt_tokens": 670,
+      "prompt_tok_s": 12114.637012928306,
+      "gen_tokens": 27,
+      "gen_tok_s": 20.24415955996695
+    },
+    {
+      "wall_s": 1.3880871660003322,
+      "load_s": 0.0022845,
+      "prompt_tokens": 670,
+      "prompt_tok_s": 13792.535562097288,
+      "gen_tokens": 27,
+      "gen_tok_s": 20.445995311051743
+    },
+    {
+      "wall_s": 1.5336752500006696,
+      "load_s": 0.010947625,
+      "prompt_tokens": 670,
+      "prompt_tok_s": 12923.136271578744,
+      "gen_tokens": 27,
+      "gen_tok_s": 19.244928783071874
+    },
+    {
+      "wall_s": 1.48007887499989,
+      "load_s": 0.030908208,
+      "prompt_tokens": 670,
+      "prompt_tok_s": 11569.876875787873,
+      "gen_tokens": 27,
+      "gen_tok_s": 20.045213091751396
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+digraph G {
+  rankdir=LR; bgcolor="white"; pad=0.3; nodesep=0.45; ranksep=0.6;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, color="#334155", penwidth=1.3];
+  edge [fontname="Helvetica", fontsize=10, color="#475569", penwidth=1.2];
+
+  user  [label="User\n(natural-language task)", fillcolor="#e0f2fe"];
+  ctrl  [label="ReAct Controller\nreact_agent.py\n\n• builds chat messages\n• parses Thought / Action /\n  Action Input (JSON or tool(...))\n• loop guard + step limit", fillcolor="#fef9c3", width=2.6];
+  llm   [label="Local LLM\nllama3.2:3b (Q4)\nOllama REST :11434\n/api/chat, temp 0.1", fillcolor="#ede9fe"];
+  tools [label="Tool Registry  ml_tools.py\n\nload_dataset_summary · train_sklearn_model\ntrain_pytorch_mlp · tune_hyperparameters\nreduce_features (PCA / SFS)\ntrain_deep_pytorch (BN + Dropout + LR sched)\ncross_validate_model · predict_sample", fillcolor="#dcfce7", width=3.4];
+  heal  [label="Self-Healing Layer\nclassify_error()\nNAN_LOSS · SHAPE_MISMATCH\nINVALID_PARAMETER · BAD_JSON\nUNKNOWN_TOOL · REPEATED_FAILURE\n→ error + recovery hint", fillcolor="#fee2e2"];
+  ans   [label="Final Answer\n+ logs/*.txt traces\n+ benchmark_results.md", fillcolor="#e0f2fe"];
+
+  user -> ctrl [label="query"];
+  ctrl -> llm  [label="prompt + history"];
+  llm  -> ctrl [label="Thought, Action,\nAction Input"];
+  ctrl -> tools [label="call tool(**kwargs)"];
+  tools -> ctrl [label="Observation (JSON)"];
+  tools -> heal [label="exception", color="#dc2626", fontcolor="#dc2626"];
+  heal -> ctrl [label="TOOL ERROR + hint\n(LLM retries with\ncorrected arguments)", color="#dc2626", fontcolor="#dc2626"];
+  ctrl -> ans [label="'Final Answer:'"];
+  {rank=same; llm; tools}
+}
